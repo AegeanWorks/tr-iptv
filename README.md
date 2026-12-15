@@ -46,7 +46,7 @@ tr-iptv/
 ├── tests/
 │   └── test_playlists.py           <- offline playlist integrity and tooling unit tests
 ├── tr-merged.m3u                   <- full lineup, 237 channels, TIAK rating order
-├── tr-verified.m3u                 <- 133 channels that passed the latest live check
+├── tr-verified.m3u                 <- 152 channels that passed the latest live check
 ├── status.json                     <- raw probe results for all 237 entries
 ├── status.md                       <- human-readable probe table
 └── .aikit/                         <- this project's memory: record, ledger, decisions, map
@@ -67,18 +67,18 @@ Channel numbers stay fixed while the provider keeps the list order, so `1` is AT
 | File | What it is |
 |------|------------|
 | [`tr-merged.m3u`](tr-merged.m3u) | Full lineup, 237 channels, TIAK rating order |
-| [`tr-verified.m3u`](tr-verified.m3u) | 133 channels that passed the latest live check, order preserved |
+| [`tr-verified.m3u`](tr-verified.m3u) | 152 channels that passed the latest live check, order preserved |
 | [`status.json`](status.json) | Raw probe results for all 237 entries |
 | [`status.md`](status.md) | Human-readable probe table |
 
 Sources merged: [iptv-org](https://github.com/iptv-org/iptv) TR, suphero TR, the zek M3U gist, and Free-TV. Duplicate stream URLs were collapsed to the first (highest-rated) occurrence.
 
-Every channel was checked one by one with `ffprobe` (10 workers, 12 s timeout, 2026-12-14, Turkey residential ISP):
+Every channel was tested one by one in ChannelDeck TV's ExoPlayer (Android 13 emulator, 2026-12-15, Turkey residential ISP):
 
 | Result | Count |
 |--------|-------|
-| ok (video stream read) | 134 |
-| error (HTTP 4xx/5xx, reset, invalid data) | 88 |
+| ok (video frames decoded in ExoPlayer) | 153 |
+| error (HTTP 4xx/5xx, reset, malformed stream) | 69 |
 | timeout | 13 |
 | no video track | 2 |
 

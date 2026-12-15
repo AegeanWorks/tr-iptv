@@ -5,13 +5,9 @@
     "logo": "https://i.imgur.com/HyVUwFC.png",
     "group": "Turkey",
     "tvg_id": "ATV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 502 / UnrecognizedInputFormatException",
+    "video": null,
     "position": 1
   },
   {
@@ -23,7 +19,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -38,9 +34,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 3
   },
@@ -53,9 +49,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 640,
-      "height": 360
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 4
   },
@@ -68,9 +64,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 5
   },
@@ -83,7 +79,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -98,9 +94,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 7
   },
@@ -113,9 +109,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 8
   },
@@ -128,9 +124,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 9
   },
@@ -140,9 +136,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",
     "group": "Turkey",
     "tvg_id": "TRTHaber.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 10
   },
   {
@@ -154,7 +154,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -169,7 +169,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -184,7 +184,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -199,9 +199,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 640,
-      "height": 360
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 14
   },
@@ -214,9 +214,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
     },
     "position": 15
   },
@@ -229,9 +229,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 16
   },
@@ -244,7 +244,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "hevc",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -259,9 +259,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 18
   },
@@ -274,9 +274,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 0,
-      "height": 0
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 19
   },
@@ -289,7 +289,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -304,9 +304,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 21
   },
@@ -316,9 +316,13 @@
     "logo": "https://i.imgur.com/VCywMTv.png",
     "group": "Turkey",
     "tvg_id": "MinikaCocuk.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 22
   },
   {
@@ -328,7 +332,7 @@
     "group": "Turkey",
     "tvg_id": "TV4.tr@SD",
     "status": "error",
-    "detail": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8: Server returned 404 Not Found",
+    "detail": "HTTP 404",
     "video": null,
     "position": 23
   },
@@ -339,7 +343,7 @@
     "group": "Turkey",
     "tvg_id": "TV85.tr",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_tv8_5/smil:tv8_5_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 24
   },
@@ -350,7 +354,7 @@
     "group": "Turkey",
     "tvg_id": "UlkeTV.tr@SD",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_ulketv2/live.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 25
   },
@@ -363,7 +367,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -378,9 +382,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 0,
-      "height": 0
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 27
   },
@@ -393,7 +397,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -408,9 +412,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 29
   },
@@ -423,7 +427,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -438,7 +442,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -453,7 +457,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -468,9 +472,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 0,
-      "height": 0
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 33
   },
@@ -483,9 +487,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 854,
+      "height": 480
     },
     "position": 34
   },
@@ -495,13 +499,9 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
     "group": "Turkey",
     "tvg_id": "AHaber.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "no-video",
+    "detail": "audio decoded without video",
+    "video": null,
     "position": 35
   },
   {
@@ -513,7 +513,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -528,9 +528,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 37
   },
@@ -540,9 +540,13 @@
     "logo": "https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png",
     "group": "Turkey",
     "tvg_id": "A2TV.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
+    },
     "position": 38
   },
   {
@@ -554,7 +558,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -569,9 +573,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 0,
-      "height": 0
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 40
   },
@@ -582,7 +586,7 @@
     "group": "Turkey",
     "tvg_id": "AlanyaPostaTV.tr@SD",
     "status": "error",
-    "detail": "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8: I/O error",
+    "detail": "HTTP 999",
     "video": null,
     "position": 41
   },
@@ -592,9 +596,13 @@
     "logo": "https://i.imgur.com/XaJ7fp6.png",
     "group": "Turkey",
     "tvg_id": "AltasTV.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 42
   },
   {
@@ -606,7 +614,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -618,8 +626,8 @@
     "logo": "https://i.imgur.com/p3ON1oX.png",
     "group": "Turkey",
     "tvg_id": "BenguturkTV.tr@SD",
-    "status": "error",
-    "detail": "http://185.234.111.229:8000/play/a05u: Error number -138 occurred",
+    "status": "no-video",
+    "detail": "audio decoded without video",
     "video": null,
     "position": 44
   },
@@ -632,9 +640,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 45
   },
@@ -645,7 +653,7 @@
     "group": "Turkey",
     "tvg_id": "CekmekoyTV.tr@SD",
     "status": "error",
-    "detail": "https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8: I/O error",
+    "detail": "HTTP 404",
     "video": null,
     "position": 46
   },
@@ -658,7 +666,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -673,9 +681,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 48
   },
@@ -688,9 +696,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 49
   },
@@ -703,7 +711,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -715,9 +723,13 @@
     "logo": "https://i.ibb.co/QKXtdkz/sOd3INg.png",
     "group": "Turkey",
     "tvg_id": "ETVManisa.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 51
   },
   {
@@ -729,7 +741,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -744,9 +756,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 53
   },
@@ -759,9 +771,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 54
   },
@@ -774,9 +786,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 55
   },
@@ -789,7 +801,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -801,9 +813,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
     "group": "Turkey",
     "tvg_id": "GZT.tr@SD",
-    "status": "error",
-    "detail": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8: Server returned 404 Not Found",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 57
   },
   {
@@ -815,7 +831,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -827,13 +843,9 @@
     "logo": "https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png",
     "group": "Turkey",
     "tvg_id": "IlkeTV.tr@HD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 403",
+    "video": null,
     "position": 59
   },
   {
@@ -842,9 +854,13 @@
     "logo": "https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png",
     "group": "Turkey",
     "tvg_id": "KNMusicTV.az@SD",
-    "status": "error",
-    "detail": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8: Server returned 403 Forbidden (access denied)",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 60
   },
   {
@@ -853,13 +869,9 @@
     "logo": "https://i.imgur.com/9ZKqdQJ.png",
     "group": "Turkey",
     "tvg_id": "KRT.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 61
   },
   {
@@ -868,13 +880,9 @@
     "logo": "https://i.imgur.com/3br8RCq.png",
     "group": "Turkey",
     "tvg_id": "Kanal23.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 852,
-      "height": 480
-    },
+    "status": "error",
+    "detail": "HTTP 999",
+    "video": null,
     "position": 62
   },
   {
@@ -883,9 +891,13 @@
     "logo": "https://i.imgur.com/eXErSv0.png",
     "group": "Turkey",
     "tvg_id": "Kanal3.tr@SD",
-    "status": "error",
-    "detail": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8: Server returned 404 Not Found",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 63
   },
   {
@@ -894,9 +906,13 @@
     "logo": "https://i.imgur.com/eikZj19.png",
     "group": "Turkey",
     "tvg_id": "KanalHayat.tr@SD",
-    "status": "error",
-    "detail": "https://tbn02a.ltnschedule.com/hls/nx21i.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
+    },
     "position": 64
   },
   {
@@ -908,7 +924,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -923,9 +939,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 66
   },
@@ -938,7 +954,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -953,7 +969,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -968,9 +984,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 69
   },
@@ -980,9 +996,13 @@
     "logo": "https://i.imgur.com/xj1gvrq.png",
     "group": "Turkey",
     "tvg_id": "MTurkTV.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 70
   },
   {
@@ -994,7 +1014,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1009,9 +1029,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 72
   },
@@ -1021,9 +1041,13 @@
     "logo": "https://i.imgur.com/q7iVchl.png",
     "group": "Turkey",
     "tvg_id": "MekameleenTV.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 73
   },
   {
@@ -1035,9 +1059,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 74
   },
@@ -1047,13 +1071,9 @@
     "logo": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
     "group": "Turkey",
     "tvg_id": "MojTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 75
   },
   {
@@ -1062,9 +1082,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
     "group": "Turkey",
     "tvg_id": "NationalGeographicWild.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 76
   },
   {
@@ -1073,9 +1097,13 @@
     "logo": "https://i.imgur.com/qGRa1KI.png",
     "group": "Turkey",
     "tvg_id": "On4TV.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 77
   },
   {
@@ -1087,7 +1115,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -1102,9 +1130,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 79
   },
@@ -1117,9 +1145,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
     },
     "position": 80
   },
@@ -1132,7 +1160,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -1147,7 +1175,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1920,
       "height": 1080
     },
@@ -1159,13 +1187,9 @@
     "logo": "https://i.imgur.com/tQSoQXW.png",
     "group": "Turkey",
     "tvg_id": "PowerTurkSlow.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "androidx.media3.common.ParserException: Input does not start with the #EXTM3U header. {contentIsMalformed=true, dataType=4}",
+    "video": null,
     "position": 83
   },
   {
@@ -1177,9 +1201,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
     },
     "position": 84
   },
@@ -1189,9 +1213,13 @@
     "logo": "https://i.imgur.com/hrk7Uce.png",
     "group": "Turkey",
     "tvg_id": "QafTV.tr@SD",
-    "status": "error",
-    "detail": "https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 85
   },
   {
@@ -1203,9 +1231,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 86
   },
@@ -1218,9 +1246,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 87
   },
@@ -1230,13 +1258,9 @@
     "logo": "https://sercemtv.com.tr/sercemlogo.jpg",
     "group": "Turkey",
     "tvg_id": "SercemTV.tr@HD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "androidx.media3.exoplayer.source.UnrecognizedInputFormatException: None of the available extractors (FlvExtractor, FlacExtractor, WavExtractor, FragmentedMp4Extractor, Mp4Extractor",
+    "video": null,
     "position": 88
   },
   {
@@ -1245,13 +1269,9 @@
     "logo": "https://i.imgur.com/fdZpGDj.png",
     "group": "Turkey",
     "tvg_id": "ShowTurk.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "timeout",
+    "detail": ">9s",
+    "video": null,
     "position": 89
   },
   {
@@ -1260,8 +1280,8 @@
     "logo": "https://i.imgur.com/3zHdkYG.png",
     "group": "Turkey",
     "tvg_id": "TJKTV.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
+    "status": "error",
+    "detail": "HTTP 429",
     "video": null,
     "position": 90
   },
@@ -1271,9 +1291,13 @@
     "logo": "https://i.imgur.com/3zHdkYG.png",
     "group": "Turkey",
     "tvg_id": "TJKTV2.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 91
   },
   {
@@ -1282,9 +1306,13 @@
     "logo": "https://i.imgur.com/JrWFwBd.png",
     "group": "Turkey",
     "tvg_id": "TRT3.tr@SD",
-    "status": "error",
-    "detail": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243: Server returned 429 Too Many Requests",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 854,
+      "height": 480
+    },
     "position": 92
   },
   {
@@ -1296,9 +1324,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 854,
+      "height": 480
     },
     "position": 93
   },
@@ -1308,13 +1336,9 @@
     "logo": "https://i.imgur.com/UpsQsbd.png",
     "group": "Turkey",
     "tvg_id": "TV4.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 94
   },
   {
@@ -1324,7 +1348,7 @@
     "group": "Turkey",
     "tvg_id": "TV42.tr@SD",
     "status": "error",
-    "detail": "https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8: Server returned 404 Not Found",
+    "detail": "HTTP 404",
     "video": null,
     "position": 95
   },
@@ -1334,9 +1358,13 @@
     "logo": "https://i.imgur.com/mQo8yWQ.png",
     "group": "Turkey",
     "tvg_id": "TVNET.tr@SD",
-    "status": "error",
-    "detail": "https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8: Server returned 404 Not Found",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 96
   },
   {
@@ -1345,13 +1373,9 @@
     "logo": "https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png",
     "group": "Turkey",
     "tvg_id": "Tele1.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 403",
+    "video": null,
     "position": 97
   },
   {
@@ -1363,7 +1387,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1376,7 +1400,7 @@
     "group": "Turkey",
     "tvg_id": "TurksatTanitim.tr@SD",
     "status": "error",
-    "detail": "http://176.65.153.26:6004/play/a02s/index.m3u8: Server returned 403 Forbidden (access denied)",
+    "detail": "HTTP 429",
     "video": null,
     "position": 99
   },
@@ -1389,9 +1413,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 100
   },
@@ -1401,9 +1425,13 @@
     "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
     "group": "Turkey",
     "tvg_id": "beINSports1Turk.tr@SD",
-    "status": "error",
-    "detail": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad: Server returned 429 Too Many Requests",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 101
   },
   {
@@ -1412,8 +1440,8 @@
     "logo": "https://i.imgur.com/4BDJ5FT.png",
     "group": "Turkey",
     "tvg_id": "BabyTV.uk@Turkiye",
-    "status": "timeout",
-    "detail": ">12s",
+    "status": "error",
+    "detail": "HTTP 403",
     "video": null,
     "position": 102
   },
@@ -1423,9 +1451,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
     "group": "Turkey",
     "tvg_id": "FX.tr@HD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 103
   },
   {
@@ -1435,7 +1467,7 @@
     "group": "Turkey",
     "tvg_id": "HaberturkTV.tr@SD",
     "status": "error",
-    "detail": "https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8: Server returned 403 Forbidden (access denied)",
+    "detail": "HTTP 999",
     "video": null,
     "position": 104
   },
@@ -1445,9 +1477,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
     "group": "Turkey",
     "tvg_id": "NationalGeographic.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 105
   },
   {
@@ -1457,7 +1493,7 @@
     "group": "Turkey",
     "tvg_id": "TV100.tr@SD",
     "status": "error",
-    "detail": "https://tv100-live.daioncdn.net/tv100/tv100.m3u8: I/O error",
+    "detail": "HTTP 403",
     "video": null,
     "position": 106
   },
@@ -1467,9 +1503,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png",
     "group": "Turkey",
     "tvg_id": "TV8.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 107
   },
   {
@@ -1478,9 +1518,13 @@
     "logo": "https://i.imgur.com/rsoSLih.png",
     "group": "Turkey",
     "tvg_id": "tv2.tr@SD",
-    "status": "error",
-    "detail": "https://demiroren-live.daioncdn.net/teve2/teve2.m3u8: Server returned 403 Forbidden (access denied)",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 108
   },
   {
@@ -1492,9 +1536,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 109
   },
@@ -1504,13 +1548,9 @@
     "logo": "https://i.imgur.com/PexhKwp.png",
     "group": "Turkey",
     "tvg_id": "4UTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "timeout",
+    "detail": ">9s",
+    "video": null,
     "position": 110
   },
   {
@@ -1522,7 +1562,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1534,9 +1574,13 @@
     "logo": "https://i.imgur.com/rjXDCN5.png",
     "group": "Turkey",
     "tvg_id": "AlRafidainTV.tr@SD",
-    "status": "error",
-    "detail": "https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8: Server returned 5XX Server Error reply",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 112
   },
   {
@@ -1548,7 +1592,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1560,13 +1604,9 @@
     "logo": "https://i.imgur.com/U3qlEAp.png",
     "group": "Turkey",
     "tvg_id": "BRTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 403",
+    "video": null,
     "position": 114
   },
   {
@@ -1575,13 +1615,9 @@
     "logo": "https://birtv.tv/assets/upload/637f83951df60.png",
     "group": "Turkey",
     "tvg_id": "BirTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 999",
+    "video": null,
     "position": 115
   },
   {
@@ -1590,9 +1626,13 @@
     "logo": "https://i.imgur.com/bmkXfIE.png",
     "group": "Turkey",
     "tvg_id": "BloombergHT.tr@SD",
-    "status": "error",
-    "detail": "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8: Server returned 403 Forbidden (access denied)",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 116
   },
   {
@@ -1601,9 +1641,13 @@
     "logo": "https://i.imgur.com/9cl1MR8.png",
     "group": "Turkey",
     "tvg_id": "BursaTV.tr@SD",
-    "status": "error",
-    "detail": "https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 117
   },
   {
@@ -1615,7 +1659,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1630,7 +1674,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1645,7 +1689,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1660,7 +1704,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1675,9 +1719,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 426,
-      "height": 240
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 122
   },
@@ -1690,7 +1734,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1702,13 +1746,9 @@
     "logo": "https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj",
     "group": "Turkey",
     "tvg_id": "ETVKayseri.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 124
   },
   {
@@ -1720,7 +1760,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1732,9 +1772,13 @@
     "logo": "https://i.imgur.com/HF7N4Li.png",
     "group": "Turkey",
     "tvg_id": "ErzurumWebTV.tr@SD",
-    "status": "error",
-    "detail": "https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8: Server returned 404 Not Found",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 126
   },
   {
@@ -1746,9 +1790,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 426,
-      "height": 240
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 127
   },
@@ -1761,9 +1805,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 128
   },
@@ -1776,7 +1820,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1789,7 +1833,7 @@
     "group": "Turkey",
     "tvg_id": "FortunaTV.tr@SD",
     "status": "error",
-    "detail": "https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8: I/O error",
+    "detail": "androidx.media3.exoplayer.source.UnrecognizedInputFormatException: None of the available extractors (FlvExtractor, FlacExtractor, WavExtractor, FragmentedMp4Extractor, Mp4Extractor",
     "video": null,
     "position": 130
   },
@@ -1799,9 +1843,13 @@
     "logo": "https://i.imgur.com/JT5pp3Y.png",
     "group": "Turkey",
     "tvg_id": "GuneydoguTV.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 131
   },
   {
@@ -1813,9 +1861,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 854,
-      "height": 480
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 132
   },
@@ -1825,9 +1873,13 @@
     "logo": "https://i.imgur.com/CGwImKv.png",
     "group": "Turkey",
     "tvg_id": "IcelTV.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 133
   },
   {
@@ -1839,7 +1891,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1854,7 +1906,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1866,13 +1918,9 @@
     "logo": "https://i.imgur.com/Mr7XPii.png",
     "group": "Turkey",
     "tvg_id": "Kanal26.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 136
   },
   {
@@ -1882,7 +1930,7 @@
     "group": "Turkey",
     "tvg_id": "Kanal32.tr@SD",
     "status": "error",
-    "detail": "https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8: I/O error",
+    "detail": "HTTP 999",
     "video": null,
     "position": 137
   },
@@ -1892,9 +1940,13 @@
     "logo": "https://i.imgur.com/5WYaoFZ.png",
     "group": "Turkey",
     "tvg_id": "Kanal33.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 138
   },
   {
@@ -1903,9 +1955,13 @@
     "logo": "https://i.imgur.com/SIaI6Sj.png",
     "group": "Turkey",
     "tvg_id": "Kanal34.tr@SD",
-    "status": "error",
-    "detail": "https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 139
   },
   {
@@ -1917,7 +1973,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1932,9 +1988,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 141
   },
@@ -1947,7 +2003,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -1959,13 +2015,9 @@
     "logo": "https://i.imgur.com/7RNjTno.png",
     "group": "Turkey",
     "tvg_id": "KanalV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 403",
+    "video": null,
     "position": 143
   },
   {
@@ -1977,9 +2029,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 144
   },
@@ -1989,9 +2041,13 @@
     "logo": "https://i.imgur.com/ch365lh.png",
     "group": "Turkey",
     "tvg_id": "KralPopTV.tr@SD",
-    "status": "no-video",
-    "detail": "no video stream",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 145
   },
   {
@@ -2000,13 +2056,9 @@
     "logo": "https://i.imgur.com/lWeJxm0.png",
     "group": "Turkey",
     "tvg_id": "LifeTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 502",
+    "video": null,
     "position": 146
   },
   {
@@ -2015,8 +2067,8 @@
     "logo": "https://i.imgur.com/6GNp7f8.png",
     "group": "Turkey",
     "tvg_id": "LineTV.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8: I/O error",
+    "status": "timeout",
+    "detail": ">9s",
     "video": null,
     "position": 147
   },
@@ -2029,7 +2081,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -2041,9 +2093,13 @@
     "logo": "https://i.imgur.com/rfcJ674.png",
     "group": "Turkey",
     "tvg_id": "NaturalTV.tr@SD",
-    "status": "error",
-    "detail": "http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8: Error number -138 occurred",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 149
   },
   {
@@ -2055,7 +2111,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -2070,7 +2126,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -2085,9 +2141,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 152
   },
@@ -2100,9 +2156,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 153
   },
@@ -2112,13 +2168,9 @@
     "logo": "https://i.imgur.com/e9ca6gc.png",
     "group": "Turkey",
     "tvg_id": "OlayTurkTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 401",
+    "video": null,
     "position": 154
   },
   {
@@ -2130,9 +2182,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 155
   },
@@ -2142,9 +2194,13 @@
     "logo": "https://www.sabantv.net/images/genel/logo_20260607_151024_1962.png",
     "group": "Turkey",
     "tvg_id": "SabanTV.tr@SD",
-    "status": "error",
-    "detail": "https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8: Server returned 401 Unauthorized (authorization failed)",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 156
   },
   {
@@ -2156,7 +2212,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -2171,7 +2227,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -2186,7 +2242,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -2201,9 +2257,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 0,
-      "height": 0
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 160
   },
@@ -2213,13 +2269,9 @@
     "logo": "https://i.imgur.com/8PmXz9t.png",
     "group": "Turkey",
     "tvg_id": "TRTDiyanetCocuk.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 0,
-      "height": 0
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 161
   },
   {
@@ -2228,13 +2280,9 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png",
     "group": "Turkey",
     "tvg_id": "TRTEBA.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 162
   },
   {
@@ -2243,9 +2291,13 @@
     "logo": "https://i.imgur.com/CRBfZi4.png",
     "group": "Turkey",
     "tvg_id": "TRTEBAIlkokul.tr@SD",
-    "status": "error",
-    "detail": "https://tv-e-okul00.medya.trt.com.tr/master.m3u8: Invalid data found when processing input",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 163
   },
   {
@@ -2254,9 +2306,13 @@
     "logo": "https://i.imgur.com/vj2L2L2.png",
     "group": "Turkey",
     "tvg_id": "TRTEBALise.tr@SD",
-    "status": "timeout",
-    "detail": ">12s",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 164
   },
   {
@@ -2265,13 +2321,9 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png",
     "group": "Turkey",
     "tvg_id": "TRTTurk.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 640,
-      "height": 360
-    },
+    "status": "timeout",
+    "detail": ">9s",
+    "video": null,
     "position": 165
   },
   {
@@ -2280,9 +2332,13 @@
     "logo": "https://i.imgur.com/8CtrYVb.png",
     "group": "Turkey",
     "tvg_id": "TV1.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 166
   },
   {
@@ -2291,9 +2347,13 @@
     "logo": "https://i.imgur.com/6T472LM.png",
     "group": "Turkey",
     "tvg_id": "TV41.tr@SD",
-    "status": "error",
-    "detail": "http://stream.taksimbilisim.com:1935/tv41/bant1/TV41.m3u8: Error number -138 occurred",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
+    },
     "position": 167
   },
   {
@@ -2302,9 +2362,13 @@
     "logo": "https://i.imgur.com/k4R5CzO.png",
     "group": "Turkey",
     "tvg_id": "TV52.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 168
   },
   {
@@ -2316,9 +2380,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 169
   },
@@ -2331,9 +2395,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
     },
     "position": 170
   },
@@ -2343,9 +2407,13 @@
     "logo": "https://i.imgur.com/f0Soeob.png",
     "group": "Turkey",
     "tvg_id": "TonTV.tr@SD",
-    "status": "error",
-    "detail": "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8: Server returned 404 Not Found",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 171
   },
   {
@@ -2354,9 +2422,13 @@
     "logo": "https://i.imgur.com/2AcRKdL.png",
     "group": "Turkey",
     "tvg_id": "TurkHaberTV.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
+    },
     "position": 172
   },
   {
@@ -2365,13 +2437,9 @@
     "logo": "https://i.imgur.com/8KO0uxn.png",
     "group": "Turkey",
     "tvg_id": "UrfaNatikTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "androidx.media3.common.ParserException: Input does not start with the #EXTM3U header. {contentIsMalformed=true, dataType=4}",
+    "video": null,
     "position": 173
   },
   {
@@ -2383,7 +2451,7 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
+      "codec": "exoplayer",
       "width": 1280,
       "height": 720
     },
@@ -2395,9 +2463,13 @@
     "logo": "https://i.imgur.com/wRP9XA7.png",
     "group": "Turkey",
     "tvg_id": "ViasatHistory.tr@SD",
-    "status": "error",
-    "detail": "https://nord.ayakkabiparti.lol/viasathistory/index.m3u8: Invalid data found when processing input",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
+    },
     "position": 175
   },
   {
@@ -2406,13 +2478,9 @@
     "logo": "https://i.imgur.com/rTBX6lS.png",
     "group": "Turkey",
     "tvg_id": "YOLTV.de@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 176
   },
   {
@@ -2421,13 +2489,9 @@
     "logo": "https://i.imgur.com/o0eevnb.png",
     "group": "Turkey",
     "tvg_id": "ZarokTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 999",
+    "video": null,
     "position": 177
   },
   {
@@ -2437,7 +2501,7 @@
     "group": "Turkey",
     "tvg_id": "360.tr@SD",
     "status": "error",
-    "detail": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8: Server returned 404 Not Found",
+    "detail": "HTTP 999",
     "video": null,
     "position": 178
   },
@@ -2448,7 +2512,7 @@
     "group": "Turkey",
     "tvg_id": "AkitTV.tr@SD",
     "status": "error",
-    "detail": "https://akittv-live.ercdn.net/akittv/akittv.m3u8: I/O error",
+    "detail": "android.system.ErrnoException: connect failed: ECONNREFUSED (Connection refused)",
     "video": null,
     "position": 179
   },
@@ -2459,7 +2523,7 @@
     "group": "Turkey",
     "tvg_id": "BizimevTV.tr@SD",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_bizimev/bizimev_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 180
   },
@@ -2469,9 +2533,13 @@
     "logo": "https://i.imgur.com/L0NHKBM.png",
     "group": "Turkey",
     "tvg_id": "FlashTV.tr@SD",
-    "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_flashtv/live.m3u8: Error number -10054 occurred",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 181
   },
   {
@@ -2481,7 +2549,7 @@
     "group": "Turkey",
     "tvg_id": "Number1Turk.tr@SD",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_nr1turk2/live.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 182
   },
@@ -2491,13 +2559,9 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/TRT_EBA_TV_logo.svg/960px-TRT_EBA_TV_logo.svg.png",
     "group": "Turkey",
     "tvg_id": "TRTEBA.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 503",
+    "video": null,
     "position": 183
   },
   {
@@ -2506,9 +2570,13 @@
     "logo": "https://cms-tabii-public-image.tabii.com/int/w300/43020.jpeg",
     "group": "Turkey",
     "tvg_id": "TabiiSpor6.tr@SD",
-    "status": "error",
-    "detail": "https://vbtob9hyq58eiophct5qctxr2.medya.trt.com.tr/master.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1024,
+      "height": 576
+    },
     "position": 184
   },
   {
@@ -2517,9 +2585,13 @@
     "logo": "https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png",
     "group": "Turkey",
     "tvg_id": "ATVAvrupa.tr@SD",
-    "status": "error",
-    "detail": "https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8: Server returned 5XX Server Error reply",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1080,
+      "height": 720
+    },
     "position": 185
   },
   {
@@ -2531,8 +2603,8 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1024,
+      "codec": "exoplayer",
+      "width": 480,
       "height": 576
     },
     "position": 186
@@ -2546,8 +2618,8 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1080,
+      "codec": "exoplayer",
+      "width": 1280,
       "height": 720
     },
     "position": 187
@@ -2561,8 +2633,8 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 480,
+      "codec": "exoplayer",
+      "width": 720,
       "height": 576
     },
     "position": 188
@@ -2573,13 +2645,9 @@
     "logo": "https://i.imgur.com/MymuDJ1.png",
     "group": "Turkey",
     "tvg_id": "KayTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
-    },
+    "status": "error",
+    "detail": "HTTP 999",
+    "video": null,
     "position": 189
   },
   {
@@ -2588,13 +2656,9 @@
     "logo": "https://i.imgur.com/3CWV8bS.png",
     "group": "Turkey",
     "tvg_id": "MercanTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 720,
-      "height": 576
-    },
+    "status": "error",
+    "detail": "HTTP 404",
+    "video": null,
     "position": 190
   },
   {
@@ -2603,9 +2667,13 @@
     "logo": "https://i.imgur.com/DWN9ulT.png",
     "group": "Turkey",
     "tvg_id": "MovieSmartTurk.tr@SD",
-    "status": "error",
-    "detail": "http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174: Error number -10054 occurred",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 832,
+      "height": 468
+    },
     "position": 191
   },
   {
@@ -2614,9 +2682,13 @@
     "logo": "https://i.imgur.com/VwWTnf0.png",
     "group": "Turkey",
     "tvg_id": "TGRTBelgesel.tr@SD",
-    "status": "no-video",
-    "detail": "no video stream",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 854,
+      "height": 480
+    },
     "position": 192
   },
   {
@@ -2625,13 +2697,9 @@
     "logo": "https://i.imgur.com/Uhg95Ze.png",
     "group": "Turkey",
     "tvg_id": "TVDen.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 832,
-      "height": 468
-    },
+    "status": "timeout",
+    "detail": ">9s",
+    "video": null,
     "position": 193
   },
   {
@@ -2643,9 +2711,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 854,
-      "height": 480
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
     },
     "position": 194
   },
@@ -2655,9 +2723,13 @@
     "logo": "https://i.imgur.com/NrxHGnb.png",
     "group": "Turkey",
     "tvg_id": "HunatTV.tr@SD",
-    "status": "error",
-    "detail": "https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8: Error number -138 occurred",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 854,
+      "height": 480
+    },
     "position": 195
   },
   {
@@ -2666,13 +2738,9 @@
     "logo": "https://obbtv.com/obbtv-yeni/assets/logo.png",
     "group": "Turkey",
     "tvg_id": "OBBTV.tr@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "androidx.media3.common.ParserException: Input does not start with the #EXTM3U header. {contentIsMalformed=true, dataType=4}",
+    "video": null,
     "position": 196
   },
   {
@@ -2684,9 +2752,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 854,
-      "height": 480
+      "codec": "exoplayer",
+      "width": 320,
+      "height": 240
     },
     "position": 197
   },
@@ -2696,9 +2764,13 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
     "group": "Turkey",
     "tvg_id": "BBCEarth.uk@Turkiye",
-    "status": "error",
-    "detail": "https://nord.ayakkabiparti.lol/bbc/index.m3u8: Invalid data found when processing input",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 198
   },
   {
@@ -2708,7 +2780,7 @@
     "group": "Turkey",
     "tvg_id": "BBCFirst.uk@Turkiye",
     "status": "timeout",
-    "detail": ">12s",
+    "detail": ">9s",
     "video": null,
     "position": 199
   },
@@ -2718,9 +2790,13 @@
     "logo": "https://i.imgur.com/ndupxwu.png",
     "group": "Turkey",
     "tvg_id": "CayTV.tr@SD",
-    "status": "error",
-    "detail": "https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8: I/O error",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 200
   },
   {
@@ -2729,9 +2805,13 @@
     "logo": "https://i.imgur.com/f56dHgR.png",
     "group": "Turkey",
     "tvg_id": "Eurosport2.fr@Turkiye",
-    "status": "error",
-    "detail": "https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8: Error number -138 occurred",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 720,
+      "height": 576
+    },
     "position": 201
   },
   {
@@ -2743,9 +2823,9 @@
     "status": "ok",
     "detail": "",
     "video": {
-      "codec": "h264",
-      "width": 1280,
-      "height": 720
+      "codec": "exoplayer",
+      "width": 1920,
+      "height": 1080
     },
     "position": 202
   },
@@ -2755,13 +2835,9 @@
     "logo": "https://i.imgur.com/ZpUNou4.png",
     "group": "Turkey",
     "tvg_id": "RTGint.ru@SD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 720,
-      "height": 576
-    },
+    "status": "error",
+    "detail": "HTTP 999",
+    "video": null,
     "position": 203
   },
   {
@@ -2770,13 +2846,9 @@
     "logo": "https://tbbweb.tv/img/logo.png",
     "group": "Turkey",
     "tvg_id": "TrabzonBuyuksehirBelediyesiTV.tr@FHD",
-    "status": "ok",
-    "detail": "",
-    "video": {
-      "codec": "h264",
-      "width": 1920,
-      "height": 1080
-    },
+    "status": "error",
+    "detail": "HTTP 999",
+    "video": null,
     "position": 204
   },
   {
@@ -2786,7 +2858,7 @@
     "group": "Turkey",
     "tvg_id": "A2.tr",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_a2/smil:a2_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 205
   },
@@ -2797,7 +2869,7 @@
     "group": "Turkey",
     "tvg_id": "EKOTURK TV",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_ekoturk/smil:ekoturk_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 206
   },
@@ -2808,7 +2880,7 @@
     "group": "Turkey",
     "tvg_id": "ER TV",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_ertv/smil:ertv_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 207
   },
@@ -2819,7 +2891,7 @@
     "group": "Turkey",
     "tvg_id": "EURO STAR",
     "status": "error",
-    "detail": "https://xrklj56s.rocketcdn.com/eurostar.smil/chunklist.sltur.m3u8: I/O error",
+    "detail": "HTTP 999",
     "video": null,
     "position": 208
   },
@@ -2830,7 +2902,7 @@
     "group": "Turkey",
     "tvg_id": "HABERTURK.tr",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_haberturk/smil:haberturk_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 209
   },
@@ -2841,7 +2913,7 @@
     "group": "Turkey",
     "tvg_id": "KANAL 24",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_kanal24/smil:kanal24_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 210
   },
@@ -2852,7 +2924,7 @@
     "group": "Turkey",
     "tvg_id": "KANAL B",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_kanalb/smil:kanalb_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 211
   },
@@ -2863,7 +2935,7 @@
     "group": "Turkey",
     "tvg_id": "KON TV",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_kontv/smil:kontv_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 212
   },
@@ -2873,8 +2945,8 @@
     "logo": "",
     "group": "Turkey",
     "tvg_id": "KRAL POP",
-    "status": "error",
-    "detail": "http://bqgsd19q.rocketcdn.com/kralpop.smil/chunklist.sltur.m3u8: I/O error",
+    "status": "timeout",
+    "detail": ">9s",
     "video": null,
     "position": 213
   },
@@ -2885,7 +2957,7 @@
     "group": "Turkey",
     "tvg_id": "KRAL TV",
     "status": "error",
-    "detail": "http://mid5dg6m.rocketcdn.com/kraltv.smil/chunklist.sltur.m3u8: I/O error",
+    "detail": "HTTP 999",
     "video": null,
     "position": 214
   },
@@ -2896,7 +2968,7 @@
     "group": "Turkey",
     "tvg_id": "NumberOneTV.tr",
     "status": "error",
-    "detail": "https://n10101m.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8: Error number -138 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 215
   },
@@ -2907,7 +2979,7 @@
     "group": "Turkey",
     "tvg_id": "POWER",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_power/smil:power_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 403",
     "video": null,
     "position": 216
   },
@@ -2918,7 +2990,7 @@
     "group": "Turkey",
     "tvg_id": "PowerHDTurk.tr",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_powerturk/smil:powerturk_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 403",
     "video": null,
     "position": 217
   },
@@ -2929,7 +3001,7 @@
     "group": "Turkey",
     "tvg_id": "SELCUK SPORTS ALTERNATIF 1",
     "status": "error",
-    "detail": "https://528dc4ef17d725ed.mediapackage.eu-central-1.amazonaws.com/out/v1/eb0737453a18465699f31a622649ded5/manifest_1.m3u8: Server returned 403 Forbidden (access denied)",
+    "detail": "HTTP 403",
     "video": null,
     "position": 218
   },
@@ -2940,7 +3012,7 @@
     "group": "Turkey",
     "tvg_id": "SELCUK SPORTS ALTERNATIF 2",
     "status": "error",
-    "detail": "https://528dc4ef17d725ed.mediapackage.eu-central-1.amazonaws.com/out/v1/eb0737453a18465699f31a622649ded5/manifest_2.m3u8: Server returned 403 Forbidden (access denied)",
+    "detail": "HTTP 403",
     "video": null,
     "position": 219
   },
@@ -2951,7 +3023,7 @@
     "group": "Turkey",
     "tvg_id": "SELCUK SPORTS ALTERNATIF 3",
     "status": "error",
-    "detail": "https://528dc4ef17d725ed.mediapackage.eu-central-1.amazonaws.com/out/v1/eb0737453a18465699f31a622649ded5/manifest_3.m3u8: Server returned 403 Forbidden (access denied)",
+    "detail": "HTTP 403",
     "video": null,
     "position": 220
   },
@@ -2962,7 +3034,7 @@
     "group": "Turkey",
     "tvg_id": "SELCUK SPORTS ALTERNATIF 4",
     "status": "error",
-    "detail": "https://528dc4ef17d725ed.mediapackage.eu-central-1.amazonaws.com/out/v1/eb0737453a18465699f31a622649ded5/manifest_4.m3u8: Server returned 403 Forbidden (access denied)",
+    "detail": "HTTP 403",
     "video": null,
     "position": 221
   },
@@ -2973,7 +3045,7 @@
     "group": "Turkey",
     "tvg_id": "SELCUK SPORTS ALTERNATIF 5",
     "status": "error",
-    "detail": "https://528dc4ef17d725ed.mediapackage.eu-central-1.amazonaws.com/out/v1/eb0737453a18465699f31a622649ded5/manifest_5.m3u8: Server returned 403 Forbidden (access denied)",
+    "detail": "HTTP 999",
     "video": null,
     "position": 222
   },
@@ -2984,7 +3056,7 @@
     "group": "Turkey",
     "tvg_id": "SELCUK SPORTS ALTERNATIF 6",
     "status": "error",
-    "detail": "https://528dc4ef17d725ed.mediapackage.eu-central-1.amazonaws.com/out/v1/eb0737453a18465699f31a622649ded5/manifest_6.m3u8: Server returned 403 Forbidden (access denied)",
+    "detail": "androidx.media3.exoplayer.source.UnrecognizedInputFormatException: None of the available extractors (FlvExtractor, FlacExtractor, WavExtractor, FragmentedMp4Extractor, Mp4Extractor",
     "video": null,
     "position": 223
   },
@@ -2994,8 +3066,8 @@
     "logo": "",
     "group": "Turkey",
     "tvg_id": "SPORTS TV",
-    "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_sportstv/smil:sportstv_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "status": "timeout",
+    "detail": ">9s",
     "video": null,
     "position": 224
   },
@@ -3006,7 +3078,7 @@
     "group": "Turkey",
     "tvg_id": "TLC.tr",
     "status": "error",
-    "detail": "https://www.youtube.com/watch?v=IMy6RvwMJLs: Invalid data found when processing input",
+    "detail": "HTTP 999",
     "video": null,
     "position": 225
   },
@@ -3017,7 +3089,7 @@
     "group": "Turkey",
     "tvg_id": "TRT ARABI",
     "status": "error",
-    "detail": "https://tv-trtarabi.live.trt.com.tr/master.m3u8: I/O error",
+    "detail": "HTTP 999",
     "video": null,
     "position": 226
   },
@@ -3028,7 +3100,7 @@
     "group": "Turkey",
     "tvg_id": "TRTWorldHD.tr",
     "status": "error",
-    "detail": "https://tv-trtworld.live.trt.com.tr/master.m3u8: I/O error",
+    "detail": "HTTP 999",
     "video": null,
     "position": 227
   },
@@ -3039,7 +3111,7 @@
     "group": "Turkey",
     "tvg_id": "TAY TV",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_taytv/smil:taytv_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 228
   },
@@ -3050,7 +3122,7 @@
     "group": "Turkey",
     "tvg_id": "UcankusTV.tr",
     "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_ucankus/ucankus_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "detail": "HTTP 999",
     "video": null,
     "position": 229
   },
@@ -3060,8 +3132,8 @@
     "logo": "",
     "group": "Turkey",
     "tvg_id": "VUSLAT TV",
-    "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_vuslattv/smil:vuslattv_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "status": "timeout",
+    "detail": ">9s",
     "video": null,
     "position": 230
   },
@@ -3071,8 +3143,8 @@
     "logo": "",
     "group": "Turkey",
     "tvg_id": "WOMAN TV",
-    "status": "error",
-    "detail": "https://mn-nl.mncdn.com/blutv_womankadin/smil:womankadin_sd.smil/playlist.m3u8: Error number -10054 occurred",
+    "status": "timeout",
+    "detail": ">9s",
     "video": null,
     "position": 231
   },
@@ -3082,8 +3154,8 @@
     "logo": "",
     "group": "Turkey",
     "tvg_id": "YABAN TV",
-    "status": "error",
-    "detail": "https://59cba4d34b678.streamlock.net/live1/yabantv/playlist.m3u8: Error number -138 occurred",
+    "status": "timeout",
+    "detail": ">9s",
     "video": null,
     "position": 232
   },
@@ -3093,8 +3165,8 @@
     "logo": "",
     "group": "Turkey",
     "tvg_id": "EBA TV LISE",
-    "status": "error",
-    "detail": "https://tv-e-okul02.live.trt.com.tr/master.m3u8: I/O error",
+    "status": "timeout",
+    "detail": ">9s",
     "video": null,
     "position": 233
   },
@@ -3105,7 +3177,7 @@
     "group": "Turkey",
     "tvg_id": "EBA TV ORTAOKUL",
     "status": "error",
-    "detail": "https://tv-e-okul01.live.trt.com.tr/master.m3u8: I/O error",
+    "detail": "HTTP 999",
     "video": null,
     "position": 234
   },
@@ -3116,7 +3188,7 @@
     "group": "Turkey",
     "tvg_id": "EBA TV ILKOKUL",
     "status": "error",
-    "detail": "https://tv-e-okul00.live.trt.com.tr/master.m3u8: I/O error",
+    "detail": "HTTP 502",
     "video": null,
     "position": 235
   },
@@ -3126,8 +3198,8 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/CGTN_Documentary_logo.png/960px-CGTN_Documentary_logo.png",
     "group": "Turkey",
     "tvg_id": "CGTNDocumentary.tr@SD",
-    "status": "error",
-    "detail": "https://mn-nl.mncdn.com/dogusdyg_drone/cgtn/playlist.m3u8: Error number -10054 occurred",
+    "status": "timeout",
+    "detail": ">9s",
     "video": null,
     "position": 236
   },
@@ -3137,9 +3209,13 @@
     "logo": "",
     "group": "Turkey",
     "tvg_id": "TMB.tr",
-    "status": "error",
-    "detail": "https://www.tvkaista.net/stream-forwarder/get.php?x=TMBTV: Server returned 5XX Server Error reply",
-    "video": null,
+    "status": "ok",
+    "detail": "",
+    "video": {
+      "codec": "exoplayer",
+      "width": 1280,
+      "height": 720
+    },
     "position": 237
   }
 ]

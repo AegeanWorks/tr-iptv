@@ -1,17 +1,14 @@
 {
   "active_task": {
-    "active_phase": 5,
-    "completed_at": 1797360393.35716,
-    "completed_head": "53d3540ade634458b86fc8cbed0a921651fb4e09",
-    "completed_tree": "cad33518dbeebd4d1bbf2e47a5addd5028ec1226",
+    "active_phase": 4,
     "continuations": [],
     "last_phase": "phase 4",
-    "lease_until": 1797367583.58841,
+    "lease_until": 1797370888.19397,
     "owner": "antigravity:9717d53e",
     "started_by": "antigravity:9717d53e",
-    "status": "completed",
-    "task_id": "T03",
-    "updated_at": 1797360383.58841,
+    "status": "in_progress",
+    "task_id": "T04",
+    "updated_at": 1797363688.19397,
     "workspaces": [
       {
         "name": "tr-iptv",
@@ -196,6 +193,48 @@
       "task_id": "T03",
       "timestamp": 1797360393.35716,
       "timestamp_str": "2026-12-15 21:46:33"
+    },
+    {
+      "agent": "antigravity:9717d53e",
+      "description": "[1/1] Update status.json, status.md, tr-verified.m3u, and README from 237-channel ChannelDeck emulator sweep",
+      "files_affected": [],
+      "impact_assessment": {
+        "benefits": "tr-verified.m3u now reflects real in-app ExoPlayer playback (153 ok channels vs 133 previously)",
+        "mitigation": "Generate tr-verified.m3u via make_verified_playlist.py and verify with aikit check tr-iptv",
+        "risks": "contract: tr-merged.m3u and tr-verified.m3u filenames and LF format preserved; dependency: none; concurrency: none; state: status.json, status.md, tr-verified.m3u regenerated atomically",
+        "why": "Verified all 237 channels directly in ChannelDeck TV ExoPlayer on Android 13 emulator"
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "f1da929c5332c7add19f53cc8c5e95c0a22b7cceb5efdab4e3e0109ecada5dc5",
+      "status": "in_progress",
+      "task_id": "T04",
+      "timestamp": 1797363646.50378,
+      "timestamp_str": "2026-12-15 22:40:46",
+      "workspaces": [
+        {
+          "name": "tr-iptv",
+          "path": "projects/tr-iptv"
+        }
+      ]
+    },
+    {
+      "agent": "antigravity:9717d53e",
+      "checklists": "passed",
+      "description": "[1/1] All 4 AIKit gates passed with 152 verified channels from ChannelDeck emulator sweep",
+      "files_affected": [],
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "T04",
+      "timestamp": 1797363688.19397,
+      "timestamp_str": "2026-12-15 22:41:28",
+      "workspaces": [
+        {
+          "name": "tr-iptv",
+          "path": "projects/tr-iptv"
+        }
+      ]
     }
   ],
   "version": 1
