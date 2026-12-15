@@ -2,7 +2,7 @@
 
 <!-- aegean:media:start -->
 <p align="center"><img src="assets/social-preview.svg" alt="TR-IPTV social preview" width="100%"></p>
-<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-AL--1.1-2f9e44" alt="License"></a> <a href="https://github.com/AegeanWorks/AIKit"><img src="https://img.shields.io/badge/AIKit-integrated-6f42c1" alt="AIKit Integrated"></a></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2F%20CC0--1.0-2f9e44" alt="License: MIT / CC0-1.0"></a> <a href="https://github.com/AegeanWorks/AIKit"><img src="https://img.shields.io/badge/AIKit-integrated-6f42c1" alt="AIKit Integrated"></a></p>
 <!-- aegean:media:end -->
 
 ChannelDeck's Turkish channel lineup: a single merged M3U playlist ordered by [TIAK](https://tiak.com.tr/tablolar) monthly viewing shares (highest first), so ATV, Kanal D, NOW, TRT 1 and Show TV lead the list and niche local channels sit at the bottom.
@@ -35,10 +35,9 @@ python scripts/make_verified_playlist.py tr-merged.m3u status.json tr-verified.m
 tr-iptv/
 ├── .gitattributes                  <- LF line endings for M3U playlists and project files
 ├── .gitignore                      <- transient AIKit state excluded
-├── LICENSE                         <- Aegean License 1.1 (AL-1.1): free personal use
-├── COMMERCIAL.md                   <- Commercial licensing terms
-├── LICENSES/                       <- REUSE license texts
-├── REUSE.toml                      <- Machine-readable SPDX metadata
+├── LICENSE                         <- MIT License for scripts, tests, and assets
+├── LICENSES/                       <- REUSE license texts (MIT and CC0-1.0)
+├── REUSE.toml                      <- Machine-readable SPDX split (MIT code / CC0-1.0 playlists)
 ├── README.md
 ├── assets/                         <- approved brand logo and social preview
 ├── scripts/
@@ -102,5 +101,7 @@ Streams are index entries collected from public community playlists; this reposi
 ## 📜 License
 
 <!-- aegean:license:start -->
-Free for personal use under the Aegean License 1.1 (AL-1.1); see [LICENSE](LICENSE). Any commercial use needs the Aegean Commercial License 1.0 (ACL-1.0); see [COMMERCIAL.md](COMMERCIAL.md).
+- **Tooling, tests, and brand assets** (`scripts/`, `tests/`, `assets/`): licensed under the [MIT License](LICENSE).
+- **Playlist and probe index files** (`tr-merged.m3u`, `tr-verified.m3u`, `status.json`, `status.md`): dedicated to the public domain under [CC0 1.0 Universal](LICENSES/CC0-1.0.txt) (see [REUSE.toml](REUSE.toml)).
+- **Streams:** Rights to all broadcast streams belong solely to their respective broadcasters; no commercial license is offered for stream links.
 <!-- aegean:license:end -->

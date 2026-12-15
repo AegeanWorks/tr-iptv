@@ -1,7 +1,13 @@
 version = 1
 
 [[annotations]]
-path = ["**"]
-precedence = "aggregate"
+path = ["scripts/**", "tests/**", "assets/**", "README.md", ".aikit/**", ".gitattributes", ".gitignore", "LICENSE", "REUSE.toml"]
+precedence = "override"
 SPDX-FileCopyrightText = "2026 AegeanWorks"
-SPDX-License-Identifier = "LicenseRef-AL-1.1"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["tr-merged.m3u", "tr-verified.m3u", "status.json", "status.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 AegeanWorks"
+SPDX-License-Identifier = "CC0-1.0"
