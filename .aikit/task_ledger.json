@@ -1,12 +1,15 @@
 {
   "active_task": {
-    "active_phase": 4,
+    "active_phase": 5,
+    "completed_at": 1797360098.86136,
+    "completed_head": "f2dbb80c0dfa66d923ddd5ff78892417df2f76d3",
+    "completed_tree": "85bb058d79c2a99aeb0d244cd64b8755c0b3129b",
     "continuations": [],
     "last_phase": "phase 4",
     "lease_until": 1797367296.47649,
     "owner": "antigravity:9717d53e",
     "started_by": "antigravity:9717d53e",
-    "status": "in_progress",
+    "status": "completed",
     "task_id": "T02",
     "updated_at": 1797360096.47649,
     "workspaces": [
@@ -117,6 +120,23 @@
           "path": "projects/tr-iptv"
         }
       ]
+    },
+    {
+      "agent": "antigravity:9717d53e",
+      "delivery": {
+        "forced": false,
+        "roots": [
+          ""
+        ]
+      },
+      "description": "Task 'T02' completed successfully.",
+      "head": "f2dbb80c0dfa66d923ddd5ff78892417df2f76d3",
+      "phase": "completed",
+      "phase_num": 5,
+      "status": "completed",
+      "task_id": "T02",
+      "timestamp": 1797360098.86136,
+      "timestamp_str": "2026-12-15 21:41:38"
     }
   ],
   "version": 1
