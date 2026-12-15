@@ -51,14 +51,40 @@ Channel numbers stay fixed while the provider keeps the list order, so
 `1` is ATV, `2` is Kanal D, and so on, matching the directory numbering shown
 in the app.
 
-## Re-check
+## Cold-Start Quick Reference
 
-The probe scripts live in the ChannelDeck workspace (`scratch/probe_playlist.py`
-and `scratch/make_verified_playlist.py`):
+- **Runtime Prerequisites**: Python 3.10+ (standard library only); `ffprobe` on `PATH` for live stream probing.
+
+- **Canonical Regression Shield Gate**:
+```bash
+python -m unittest discover -s tests
+```
+
+### Re-probing streams
 
 ```bash
-python probe_playlist.py tr-merged.m3u --workers 10 --timeout 12 --json status.json
-python make_verified_playlist.py tr-merged.m3u status.json tr-verified.m3u
+python scripts/probe_playlist.py tr-merged.m3u --workers 10 --timeout 12 --json status.json
+python scripts/make_verified_playlist.py tr-merged.m3u status.json tr-verified.m3u
+```
+
+## What's Inside
+
+```text
+tr-iptv/
+├── .aikit/
+├── assets/
+├── scripts/
+│   ├── make_verified_playlist.py
+│   └── probe_playlist.py
+├── tests/
+│   └── test_playlists.py
+├── .gitattributes
+├── .gitignore
+├── README.md
+├── status.json
+├── status.md
+├── tr-merged.m3u
+└── tr-verified.m3u
 ```
 
 ## Legal

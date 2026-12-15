@@ -1,0 +1,64 @@
+{
+  "active_task": {
+    "active_phase": 4,
+    "continuations": [],
+    "last_phase": "phase 4",
+    "lease_until": 1797362454.55507,
+    "owner": "antigravity:9717d53e",
+    "started_by": "antigravity:9717d53e",
+    "status": "in_progress",
+    "task_id": "T01",
+    "updated_at": 1797355254.55507,
+    "workspaces": [
+      {
+        "name": "tr-iptv",
+        "path": "projects/tr-iptv"
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "agent": "antigravity:9717d53e",
+      "description": "[1/2] Promote tr-iptv to a governed AIKit project with scripts, tests, and passing gates",
+      "files_affected": [],
+      "impact_assessment": {
+        "benefits": "Self-contained repo with reproducible verification, hygiene-compliant tooling, and passing AIKit gates",
+        "mitigation": "Keep tr-merged.m3u and tr-verified.m3u paths untouched, add unit tests covering parser and playlist integrity, run aikit check tr-iptv",
+        "risks": "Contract: raw playlist URLs and filenames must stay unchanged for TV subscribers; Dependency: stdlib-only scripts; Concurrency: thread pool bounded; State: atomic writes for generated files",
+        "why": "tr-iptv lived in scratch/ without .aikit memory, local probe scripts, or automated tests"
+      },
+      "phase": "phase 2",
+      "phase_num": 2,
+      "plan_digest": "cdf4e86d61eaab8f6a2ac994b046d6a59e16ad0a981b43fdf1360edc2c79321e",
+      "status": "in_progress",
+      "task_id": "T01",
+      "timestamp": 1797355165.71076,
+      "timestamp_str": "2026-12-15 20:19:25",
+      "workspaces": [
+        {
+          "name": "tr-iptv",
+          "path": "projects/tr-iptv"
+        }
+      ]
+    },
+    {
+      "agent": "antigravity:9717d53e",
+      "checklists": "passed",
+      "description": "[2/2] All 4 AIKit gates passed (hygiene, guidelines, secrets, test)",
+      "files_affected": [],
+      "phase": "phase 4",
+      "phase_num": 4,
+      "status": "in_progress",
+      "task_id": "T01",
+      "timestamp": 1797355254.55507,
+      "timestamp_str": "2026-12-15 20:20:54",
+      "workspaces": [
+        {
+          "name": "tr-iptv",
+          "path": "projects/tr-iptv"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
