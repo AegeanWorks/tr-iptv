@@ -5,16 +5,30 @@
       "generated_at": "2026-12-15T20:19:08",
       "generator": "aikit",
       "path": "assets/logo.svg",
-      "review": null,
-      "status": "pending_review"
+      "review": {
+        "method": "structural",
+        "notes": "Valid 512x512 SVG logo with AegeanWorks identity and TI monogram",
+        "reviewed_at": "2026-12-15T21:40:18",
+        "reviewer": "agent:antigravity",
+        "score": 85,
+        "status": "approved"
+      },
+      "status": "approved"
     },
     "social_preview": {
       "commit": "",
       "generated_at": "2026-12-15T20:19:08",
       "generator": "aikit",
       "path": "assets/social-preview.svg",
-      "review": null,
-      "status": "pending_review"
+      "review": {
+        "method": "structural",
+        "notes": "Valid 1280x640 SVG social preview with AegeanWorks layout and project summary",
+        "reviewed_at": "2026-12-15T21:40:18",
+        "reviewer": "agent:antigravity",
+        "score": 85,
+        "status": "approved"
+      },
+      "status": "approved"
     }
   },
   "has_ui": false,

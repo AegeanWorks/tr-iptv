@@ -13,8 +13,16 @@
   "test_budget_ms": null,
   "test_command": "python -m unittest discover -s tests",
   "topics": [
-    "aikit"
+    "aikit",
+    "iptv",
+    "m3u",
+    "turkey",
+    "turkish-tv",
+    "channeldeck",
+    "tiak"
   ],
+  "topics_reviewed_at": "2026-12-15",
+  "topics_source": "manual",
   "ui_checked_at": "2026-12-15",
   "ui_evidence": [
     "scripts/make_verified_playlist.py",
