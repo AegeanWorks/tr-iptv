@@ -7,10 +7,10 @@
       "path": "assets/logo.svg",
       "review": {
         "method": "structural",
-        "notes": "Valid 512x512 SVG logo with AegeanWorks identity and TI monogram",
-        "reviewed_at": "2026-12-15T21:40:18",
+        "notes": "Custom 512x512 SVG broadcast/TV emblem with crisp TR-IPTV typography",
+        "reviewed_at": "2026-12-15T21:41:25",
         "reviewer": "agent:antigravity",
-        "score": 85,
+        "score": 92,
         "status": "approved"
       },
       "status": "approved"
@@ -22,10 +22,10 @@
       "path": "assets/social-preview.svg",
       "review": {
         "method": "structural",
-        "notes": "Valid 1280x640 SVG social preview with AegeanWorks layout and project summary",
-        "reviewed_at": "2026-12-15T21:40:18",
+        "notes": "Custom 1280x640 SVG banner with TR-IPTV title, TV emblem, topic pills, and exact repo slug",
+        "reviewed_at": "2026-12-15T21:41:26",
         "reviewer": "agent:antigravity",
-        "score": 85,
+        "score": 92,
         "status": "approved"
       },
       "status": "approved"
